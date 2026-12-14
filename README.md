@@ -2,10 +2,6 @@
 
 Advanced Machine Learning Lab programs — Part A and Part B.
 
-Short, easy-to-learn, exam-oriented Python programs. Each program uses only the
-imports given in the lab script, runs from the terminal, and has its output
-screenshot saved in the [`screenshots/`](screenshots/) folder with the lab number.
-
 ## Part A
 
 | Lab | Program | File | Dataset | Output |
